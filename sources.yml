@@ -1,0 +1,39 @@
+version: 2
+
+sources:
+  - name: raw
+    description: Raw transactional data from our SaaS application database
+    database: analytics
+    schema: raw
+    tables:
+      - name: users
+        description: Raw user accounts table
+        columns:
+          - name: user_id
+            description: Unique user identifier
+          - name: email
+            description: User email address
+          - name: created_at
+            description: Account creation timestamp
+          - name: active
+            description: Whether user is currently active
+
+      - name: subscriptions
+        description: Raw subscription records
+        columns:
+          - name: subscription_id
+            description: Unique subscription identifier
+          - name: user_id
+            description: Foreign key to users table
+          - name: plan_type
+            description: Subscription plan (basic, pro, enterprise)
+          - name: status
+            description: Current subscription status (active, canceled, churned)
+          - name: monthly_value
+            description: MRR amount
+          - name: subscription_start_date
+            description: Date subscription started
+          - name: subscription_end_date
+            description: Date subscription ended (NULL if active)
+          - name: trial_end_date
+            description: Trial end date (NULL if not in trial)

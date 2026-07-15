@@ -1,0 +1,14 @@
+version: 2
+
+models:
+  - name: rpt_subscriptions
+    description: Wide subscription reporting table
+    columns:
+      - name: subscription_id
+      - name: user_id
+      - name: user_email
+      - name: plan_type
+      - name: plan_name
+      - name: status
+      - name: monthly_mrr
+      - name: is_active_subscription

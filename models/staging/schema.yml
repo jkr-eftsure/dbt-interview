@@ -1,0 +1,31 @@
+version: 2
+
+models:
+  - name: stg_users
+    description: Staging layer for raw users
+    columns:
+      - name: user_id
+        description: User ID
+      - name: email
+        data_type: varchar
+      - name: create_time
+        data_type: timestamp
+      - name: active
+        data_type: boolean
+      - name: _loaded_at
+        data_type: timestamp
+
+  - name: stg_subscriptions
+    description: Staging layer for raw subscriptions
+    columns:
+      - name: subscription_id
+      - name: user_id
+      - name: user_email
+      - name: user_created_at
+      - name: plan_type
+      - name: status
+      - name: monthly_value
+      - name: subscription_start_date
+      - name: subscription_end_date
+      - name: trial_end_date
+      - name: _loaded_at

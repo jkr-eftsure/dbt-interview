@@ -1,0 +1,4 @@
+plan_type,plan_name,base_monthly_price,billing_frequency
+basic,Basic Plan,100,monthly
+pro,Pro Plan,300,monthly
+enterprise,Enterprise Plan,1000,monthly

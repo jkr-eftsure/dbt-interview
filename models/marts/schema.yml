@@ -1,0 +1,26 @@
+version: 2
+
+models:
+  - name: dim_plans
+    description: Plan dimension
+    columns:
+      - name: plan_type
+      - name: plan_name
+      - name: base_monthly_price
+      - name: billing_frequency
+
+  - name: fct_subscriptions
+    description: Subscription fact table
+    columns:
+      - name: subscription_id
+      - name: user_id
+      - name: plan_type
+      - name: status
+      - name: monthly_value
+      - name: subscription_start_date
+      - name: subscription_end_date
+      - name: trial_end_date
+      - name: user_email
+      - name: user_created_at
+      - name: is_active_subscription
+      - name: mrr_contribution
